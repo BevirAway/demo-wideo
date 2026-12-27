@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nikita Bobrov, automation: an operations system for a consultancy</title>
+<meta name="description" content="How a small UK education consultancy hands its routine work to scheduled services and Claude, with the owner approving what goes out.">
+<style>
+:root{--bg:#f6f5f1;--fg:#1b1c1e;--mut:#5d5f63;--line:#d8d5cc;--acc:#1f5f4a}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121314;--fg:#efede7;--mut:#a5a39c;--line:#303235;--acc:#7fc7ab}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:0 auto;padding:64px 20px 88px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.12;margin:0 0 18px;letter-spacing:-.02em;font-weight:650;text-wrap:balance}
+h2{font-size:22px;margin:56px 0 12px;font-weight:620;letter-spacing:-.01em}
+p{margin:0 0 14px;max-width:66ch}
+.lead{color:var(--mut);font-size:19px}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:200px 1fr;gap:6px 28px;padding:16px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}
+dd{margin:0;color:var(--mut)}
+dd b{color:var(--acc);font-weight:600}
+a{color:var(--acc)}
+@media(max-width:640px){dl div{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>The routine work of a small consultancy, run by scheduled services</h1>
+<p class="lead">I built this system for a UK education consultancy and keep it running every day. The client is not named here, and there is no client data on this page.</p>
+
+<h2>What it does</h2>
+<dl>
+<div><dt>Email, WhatsApp, calls</dt><dd>New messages and call transcripts are read every few minutes and turned into tasks on a board. A reply to an existing task lands in that task, newsletters and auto-replies are skipped.</dd></div>
+<div><dt>Content</dt><dd>Monthly plan, posts, short videos and email campaigns are drafted from the plan. <b>The owner approves each one</b>, the publisher posts it at the set time.</dd></div>
+<div><dt>Mailing list</dt><dd>New CRM contacts go to Mailchimp with the right tags. Anyone who has unsubscribed is never touched.</dd></div>
+<div><dt>Website catalogue</dt><dd>School fees are checked once a week. The price block and the structured data on each page are built from the same fields.</dd></div>
+<div><dt>Invoices</dt><dd>At the start of each month the invoice is generated with the next number and date, and emailed <b>after approval</b>.</dd></div>
+</dl>
+
+<h2>How it is built</h2>
+<p>More than 20 services run on a Linux server under systemd. Most of them are plain Python and call no AI at all. Claude is used where text has to be understood or written, and it runs without access to tools unless the task needs them.</p>
+<p>Questions for the owner arrive in Telegram with buttons. Tests run every night, failed jobs retry and then raise an alert, and code written by the agents goes through pull requests.</p>
+<p>Connected services: WordPress, Mailchimp, Airtable, Trello, Instagram, Google Search Console, email, WhatsApp, Telegram.</p>
+
+<h2>Code you can read</h2>
+<p>The consultancy system is private. A related tool is open: <a href="https://github.com/BevirAway/reels-studio">Reels Studio</a>, a Claude Code setup that turns source footage into finished vertical videos. Its documentation is in Ukrainian.</p>
+
+<h2>Who made it</h2>
+<p>Nikita Bobrov. I map the routine, build the services with Claude Code, connect the APIs and look after them once they are live.</p>
+</main>
+</body>
+</html>
