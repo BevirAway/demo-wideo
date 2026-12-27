@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nikita Bobrov, video editing: demo</title>
+<meta name="description" content="Editing demo made from stock footage: a mountain climb.">
+<style>
+:root{color-scheme:dark;--bg:#101114;--fg:#f1efe9;--mut:#a3a19a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:0 auto;padding:56px 20px 80px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em;font-weight:650}
+.lead{max-width:62ch;color:var(--mut);margin:0 0 48px}
+section{margin:0 0 56px}
+h2{font-size:22px;margin:16px 0 4px;font-weight:600}
+p{margin:0;max-width:66ch}
+section p{color:var(--mut)}
+video{display:block;width:100%;height:auto;background:#000;border-radius:6px}
+.row{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:end}
+a{color:inherit}
+@media(max-width:700px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>Editing demo</h1>
+<p class="lead">Nikita Bobrov, video editor. This film is made from stock footage (Pexels), it is not client work. I edit with AI agents.</p>
+<section><video controls preload="metadata" playsinline poster="one-trail.jpg" src="one-trail.mp4"></video>
+<h2>One Trail</h2><p>A climb, 65 seconds. Music: “The Nest”, <a href="https://www.joshwoodward.com">Josh Woodward</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, shortened.</p></section>
+</main>
+</body>
+</html>
