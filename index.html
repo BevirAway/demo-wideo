@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nikita Bobrov, montaż wideo: demo</title>
-<meta name="description" content="Demo montażowe z materiałów stockowych: wyprawa w góry, trailer imprezy, lekcja rysowania i rolka trenerska.">
+<meta name="description" content="Demo montażowe z materiałów stockowych: wyprawa w góry, trailer imprezy, lekcja rysowania, rolka trenerska i animacja na białej tablicy.">
 <style>
 :root{color-scheme:dark;--bg:#101114;--fg:#f1efe9;--mut:#a3a19a}
 *{box-sizing:border-box}
@@ -17,23 +17,27 @@ h2{font-size:22px;margin:16px 0 4px;font-weight:600}
 p{margin:0;max-width:66ch}
 section p{color:var(--mut)}
 video{display:block;width:100%;height:auto;background:#000;border-radius:6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,340px));gap:32px}
 .row{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:32px;align-items:end}
 a{color:inherit}
-@media(max-width:700px){.row{grid-template-columns:1fr}}
+@media(max-width:700px){.row{grid-template-columns:1fr}.two{gap:12px}}
 </style>
 </head>
 <body>
 <main>
 <h1>Demo montażowe</h1>
-<p class="lead">Nikita Bobrov, montaż wideo. To przykłady zrobione z materiałów stockowych (Pexels), nie prace dla klientów. Montuję z pomocą agentów AI.</p>
+<p class="lead">Nikita Bobrov, montaż wideo. To przykłady zrobione z materiałów stockowych (Pexels), nie prace dla klientów.</p>
 <section id="podroz"><video controls preload="metadata" playsinline poster="podroz.jpg" src="podroz.mp4"></video>
 <h2>Jeden ślad</h2><p>Film z wyprawy w góry. Muzyka: „The Nest”, <a href="https://www.joshwoodward.com">Josh Woodward</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, skrócona.</p></section>
 <section id="impreza"><video controls preload="metadata" playsinline poster="impreza.jpg" src="impreza.mp4"></video>
 <h2>Noc świateł</h2><p>Trailer imprezy cięty pod muzykę. Wydarzenie jest zmyślone.</p></section>
 <section id="lekcja"><video controls preload="metadata" playsinline poster="lekcja.jpg" src="lekcja.mp4"></video>
-<h2>Rozeta z siedmiu kół</h2><p>Krótka lekcja rysowania z planszami, zadaniem dla uczniów i napisami. Ujęcia: Cup of Couple, Gustavo Fring, Anastasia Shuraeva i Pixabay (Pexels). Lektor i muzyka wygenerowane w ElevenLabs.</p></section>
+<h2>Rozeta z siedmiu kół</h2><p>Krótka lekcja rysowania z planszami, zadaniem dla uczniów i napisami. Ujęcia: Cup of Couple, Gustavo Fring, Anastasia Shuraeva i Pixabay (Pexels).</p></section>
 <section id="trening"><div class="row"><video controls preload="metadata" playsinline poster="trening.jpg" src="trening.mp4"></video>
-<div><h2>3 błędy w podciąganiu</h2><p>Pionowa rolka trenerska: błąd, skutek, poprawka. Ujęcia: <a href="https://www.pexels.com/video/back-workout-fitness-routine-pull-ups-40658555/">Bennit Antony, Pexels</a>. Lektor i muzyka wygenerowane w ElevenLabs.</p></div></div></section>
+<div><h2>3 błędy w podciąganiu</h2><p>Pionowa rolka trenerska: błąd, skutek, poprawka. Ujęcia: <a href="https://www.pexels.com/video/back-workout-fitness-routine-pull-ups-40658555/">Bennit Antony, Pexels</a>.</p></div></div></section>
+<section id="tablica"><div class="two"><video controls preload="metadata" playsinline poster="tablica-1.jpg" src="tablica-1.mp4"></video>
+<video controls preload="metadata" playsinline poster="tablica-2.jpg" src="tablica-2.mp4"></video></div>
+<h2>Biała tablica, dwie wersje</h2><p>Ręka rysuje kształty twarzy, dorysowuje oprawki, wyciera twarze i zostawia same okulary. Ten sam scenariusz, dwa sposoby rysowania i dwa finały. Salon jest zmyślony.</p></section>
 </main>
 </body>
 </html>
